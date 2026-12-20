@@ -1,0 +1,36 @@
+{
+  "order": [
+    "illumination",
+    "contrast",
+    "denoise"
+  ],
+  "boundary": "reflect",
+  "denoise": {
+    "method": "auto",
+    "size": 3,
+    "sigma": 1.0,
+    "d0": 60
+  },
+  "illumination": {
+    "method": "auto_gamma",
+    "gamma": 0.6,
+    "d0": 30,
+    "gamma_l": 0.6,
+    "gamma_h": 1.4,
+    "c": 1.0
+  },
+  "contrast": {
+    "method": "clahe",
+    "clip_limit": 1.5,
+    "tiles": 8,
+    "low_pct": 1.0,
+    "high_pct": 99.0
+  },
+  "sharpen": {
+    "method": "unsharp",
+    "sigma": 1.0,
+    "amount": 0.5,
+    "d0": 40
+  },
+  "_selected_by": "Exp 4: highest mean SSIM over 14 dev references x 3 combined degradations; see results/tables/exp4_order_overall.md"
+}

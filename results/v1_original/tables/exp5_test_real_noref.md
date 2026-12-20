@@ -1,0 +1,6 @@
+| image | time_s | mean_in | rms_contrast_in | entropy_in | noise_sigma_in | edge_strength_in | clipped_dark_%_in | clipped_bright_%_in | mean_out | rms_contrast_out | entropy_out | noise_sigma_out | edge_strength_out | clipped_dark_%_out | clipped_bright_%_out | dark25_in | dark25_out | auto_log |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| U04 | 0.034 | 65.215 | 30.399 | 6.580 | 0.837 | 16.005 | 0.969 | 0.003 | 125.830 | 35.013 | 6.937 | 1.938 | 34.499 | 0.011 | 0.016 | 21.649 | 74.785 | auto-gamma: mean 65.2 -> gamma 0.51 | auto-denoise: noise sigma 1.9 -> no denoising |
+| U09 | 0.032 | 94.390 | 66.723 | 7.121 | 0.893 | 24.252 | 17.262 | 0.000 | 111.043 | 65.929 | 7.406 | 1.585 | 36.431 | 0.001 | 0.023 | 4.824 | 19.533 | auto-gamma: mean 94.4 -> gamma 0.70 | auto-denoise: noise sigma 1.6 -> no denoising |
+| U11 | 0.053 | 68.956 | 45.790 | 7.136 | 2.658 | 51.393 | 0.144 | 0.615 | 118.875 | 49.897 | 7.520 | 0.877 | 60.971 | 0.000 | 0.477 | 19.890 | 58.296 | auto-gamma: mean 69.0 -> gamma 0.53 | auto-denoise: noise sigma 4.2 -> Gaussian sigma 0.70 |
+| sk_page | 0.014 | 171.545 | 56.815 | 7.444 | 4.348 | 111.104 | 0.027 | 0.195 | 151.604 | 53.040 | 7.504 | 1.520 | 94.611 | 0.000 | 0.000 | 90.483 | 76.341 | auto-gamma: mean 171.5 -> gamma 1.75 | auto-denoise: noise sigma 6.3 -> Gaussian sigma 0.70 |

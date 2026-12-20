@@ -1,0 +1,32 @@
+{"time": "2026-12-04T00:09:11", "experiment": "exp0", "step": "histogram stats", "rows": 5}
+{"time": "2026-12-04T00:09:11", "experiment": "exp0", "step": "neighbourhood", "region": "edge", "centre": [222, 95], "mean": 148.52, "std": 91.14477275192472}
+{"time": "2026-12-04T00:09:11", "experiment": "exp0", "step": "neighbourhood", "region": "flat", "centre": [600, 13], "mean": 58.0, "std": 0.0}
+{"time": "2026-12-04T00:09:11", "experiment": "exp0", "step": "adjacency", "n4": 267, "n8": 245, "opencv_n4": 267, "opencv_n8": 245}
+{"time": "2026-12-04T00:09:12", "experiment": "scratch", "step": "HE vs OpenCV", "images": 30, "images_with_any_difference": 0, "mean_ours_ms": 0.682082566667456, "mean_cv_ms": 0.19466383332276868}
+{"time": "2026-12-04T00:09:16", "experiment": "scratch", "step": "convolution vs OpenCV", "worst_abs_diff": 7.958078640513122e-13}
+{"time": "2026-12-04T00:09:16", "experiment": "boundary", "mode": "zero", "corner_mean": 51.644444444444446, "true_corner_mean": 93.94666666666667}
+{"time": "2026-12-04T00:09:17", "experiment": "boundary", "mode": "replicate", "corner_mean": 93.67555555555556, "true_corner_mean": 93.94666666666667}
+{"time": "2026-12-04T00:09:17", "experiment": "boundary", "mode": "reflect", "corner_mean": 94.08888888888889, "true_corner_mean": 93.94666666666667}
+{"time": "2026-12-04T00:09:17", "experiment": "boundary", "mode": "symmetric", "corner_mean": 94.03555555555556, "true_corner_mean": 93.94666666666667}
+{"time": "2026-12-04T00:09:18", "experiment": "boundary", "mode": "wrap", "corner_mean": 117.31111111111112, "true_corner_mean": 93.94666666666667}
+{"time": "2026-12-04T00:09:42", "experiment": "exp1", "step": "homomorphic sweep", "best_D0": 3, "best_gL": 0.6, "SSIM": 0.9228927141606944}
+{"time": "2026-12-04T00:10:03", "experiment": "exp1", "degradation": "lowcontrast", "best_method": "CLAHE 2.0", "SSIM": 0.9190384011076658, "PSNR": 20.21628591830434}
+{"time": "2026-12-04T00:10:03", "experiment": "exp1", "degradation": "lowlight", "best_method": "auto gamma", "SSIM": 0.9470306179740066, "PSNR": 24.248766740080193}
+{"time": "2026-12-04T00:10:03", "experiment": "exp1", "degradation": "uneven", "best_method": "homomorphic", "SSIM": 0.9228927141606944, "PSNR": 18.634557751274617}
+{"time": "2026-12-04T00:10:03", "experiment": "exp1", "degradation": "clean (no degradation)", "best_method": "none", "SSIM": 1.0, "PSNR": Infinity}
+{"time": "2026-12-04T00:10:04", "experiment": "exp1", "failure": "noise amplification", "noise_in": 7.894448063452661, "noise_gamma": 20.240947561958542, "noise_he": 37.7717957049779}
+{"time": "2026-12-04T00:10:04", "experiment": "exp1", "failure": "HE banding", "levels_in_crop": 51, "levels_after_HE": 45}
+{"time": "2026-12-04T00:11:50", "experiment": "exp2", "noise": "gauss15", "best_filter": "gaussian", "k": 5, "SSIM": 0.7796355511598488, "PSNR": 27.776928375196594, "EPI": 0.8298400940749903}
+{"time": "2026-12-04T00:11:50", "experiment": "exp2", "noise": "gauss30", "best_filter": "gaussian", "k": 7, "SSIM": 0.6773231666503302, "PSNR": 25.667913509256405, "EPI": 0.7080955717673466}
+{"time": "2026-12-04T00:11:50", "experiment": "exp2", "noise": "sp05", "best_filter": "median", "k": 3, "SSIM": 0.8739856840508968, "PSNR": 30.09350048753014, "EPI": 0.9120240987623619}
+{"time": "2026-12-04T00:11:50", "experiment": "exp2", "noise": "sp15", "best_filter": "median", "k": 3, "SSIM": 0.8485729265991225, "PSNR": 28.067152940858982, "EPI": 0.8597554892052237}
+{"time": "2026-12-04T00:11:52", "experiment": "exp3", "step": "ringing", "ideal": 13.39905931875478, "butterworth": 4.985463891815584, "gaussian": 5.684341886080802e-14}
+{"time": "2026-12-04T00:12:33", "experiment": "exp3", "step": "best D0 on gauss30", "filter": "ideal", "D0": 120, "SSIM": 0.5974832965263781, "PSNR": 24.49094759077182}
+{"time": "2026-12-04T00:12:33", "experiment": "exp3", "step": "best D0 on gauss30", "filter": "butterworth", "D0": 120, "SSIM": 0.6684669992948546, "PSNR": 25.440024552792654}
+{"time": "2026-12-04T00:12:33", "experiment": "exp3", "step": "best D0 on gauss30", "filter": "gaussian", "D0": 80, "SSIM": 0.6620799892582877, "PSNR": 24.81248758127187}
+{"time": "2026-12-04T00:12:33", "experiment": "exp3", "step": "best spatial gaussian", "sigma": 1.5, "SSIM": 0.6798580552691778, "PSNR": 25.51385733671538}
+{"time": "2026-12-04T00:12:38", "experiment": "exp3", "step": "timing", "rows": [{"k": 3, "spatial_ms": 3.1502229999205156, "fft_ms": 75.29280299991115}, {"k": 5, "spatial_ms": 8.279416000050333, "fft_ms": 73.88094700013426}, {"k": 9, "spatial_ms": 26.158624999879976, "fft_ms": 74.33345599997665}, {"k": 15, "spatial_ms": 72.38262399982887, "fft_ms": 72.90976099989166}, {"k": 21, "spatial_ms": 141.0492360000717, "fft_ms": 74.40806399995381}, {"k": 31, "spatial_ms": 306.99333299980935, "fft_ms": 73.21405700008654}, {"k": 41, "spatial_ms": 538.4303339999406, "fft_ms": 71.65905400006523}]}
+{"time": "2026-12-04T00:14:08", "experiment": "exp4", "step": "paired top-2", "first": "O2 illum>contrast>denoise", "second": "O1 denoise>illum>contrast", "first_wins": 29, "second_wins": 13, "mean_diff": 0.009362225613116379, "std_diff": 0.0906029434385756}
+{"time": "2026-12-04T00:14:08", "experiment": "exp4", "frozen_order": "O2 illum>contrast>denoise", "illumination": "auto_gamma", "contrast": "clahe1.5", "SSIM": 0.7169380915685798, "PSNR": 19.551570709039616}
+{"time": "2026-12-04T00:14:17", "experiment": "exp5", "step": "synthetic test", "cases": 66, "combo_SSIM_in": 0.41352731224170125, "combo_SSIM_out": 0.7294619136325968, "combo_PSNR_in": 12.805443851070645, "combo_PSNR_out": 17.22376882449079, "worse_cases": 12}
+{"time": "2026-12-04T00:14:18", "experiment": "exp5", "step": "real test", "images": 4, "mean_time_s": 0.03342282300002353, "criteria": {"U04": {"C1": "pass", "C2": "pass", "C3": "fail", "C4": "pass"}, "U09": {"C1": "pass", "C2": "pass", "C3": "fail", "C4": "fail"}, "U11": {"C1": "pass", "C2": "pass", "C3": "pass", "C4": "pass"}, "sk_page": {"C1": "fail", "C2": "pass", "C3": "pass", "C4": "fail"}}}

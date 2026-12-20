@@ -1,0 +1,103 @@
+{
+  "order": [
+    "impulse",
+    "deblur",
+    "denoise",
+    "illumination",
+    "contrast"
+  ],
+  "detection": {
+    "low_light": [
+      "mean",
+      "<",
+      60.9405
+    ],
+    "overexposure": [
+      "mean",
+      ">",
+      160.8696
+    ],
+    "low_contrast": [
+      "dynamic_range",
+      "<",
+      71.5
+    ],
+    "uneven_illumination": [
+      "illum_unevenness",
+      ">",
+      0.4194
+    ],
+    "gaussian_noise": [
+      "noise_sigma",
+      ">",
+      4.8864
+    ],
+    "salt_pepper": [
+      "impulse_fraction",
+      ">",
+      0.0227
+    ],
+    "gaussian_blur": [
+      "blur_sigma",
+      ">",
+      0.9492
+    ],
+    "motion_blur": [
+      "motion_cepstrum_peak",
+      ">",
+      11.0387
+    ]
+  },
+  "impulse": {
+    "size": 3,
+    "max_passes": 2
+  },
+  "denoise": {
+    "method": "adaptive_local",
+    "window": 5,
+    "noise_scale": 1.2,
+    "gauss_a": 0.057,
+    "gauss_min": 0.6,
+    "gauss_max": 2.5
+  },
+  "deblur": {
+    "enabled": true,
+    "K_scale": 3.0,
+    "K_min": 0.003,
+    "max_noise": 6.0,
+    "motion_length_bias": 1.11,
+    "gauss_sigma_scale": 1.0
+  },
+  "illumination": {
+    "low_light_target": 0.5,
+    "night_target": 0.35,
+    "gamma_min": 0.35,
+    "overexposure_target": 0.25,
+    "gamma_max": 2.5,
+    "night_bright_fraction": 0.0005,
+    "uneven_method": "clahe",
+    "background_cell": 16,
+    "background_sigma": 2.0,
+    "background_strength": 1.0,
+    "homomorphic": [
+      3,
+      0.6,
+      1.0
+    ],
+    "clahe_clip": 1.0
+  },
+  "contrast": {
+    "method": "stretch",
+    "low_pct": 0.5,
+    "high_pct": 99.5,
+    "clahe_clip": 1.5
+  },
+  "_notes": [
+    "detection thresholds fitted on dev by exp6_detection.py",
+    "denoise rule chosen by exp7 (adaptive local SSIM 0.732 vs Gaussian rule 0.706)",
+    "deblur K_scale=3.0, length bias=1.11 chosen by exp8",
+    "illumination/contrast chosen by exp9: uneven=CLAHE clip 1.0, low-light target=0.5, over-exposure target=0.25, night target=0.35, contrast=stretch 0.5-99.5%"
+  ],
+  "frozen": true,
+  "_selected_by": "Exp 10: order 'C deblur>denoise' had the highest mean SSIM over 14 dev references x (clean + 14 degradations); all parameters fitted on dev in Exp 6-9. Frozen before any test image was processed."
+}

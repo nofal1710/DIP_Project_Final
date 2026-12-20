@@ -1,0 +1,7 @@
+quantity,estimate mean,std
+"Gaussian sigma (true 2.0), blur2",2.153331332423853,0.17259270431989815
+"Gaussian sigma (true 2.0), blur + noise 5",1.2299147306824447,0.29417305407735295
+motion angle error (deg),0.25643716352926205,2.486432217982768e-15
+motion angle within 10 deg,1.0,0.0
+motion length raw (true 15),13.892443989449808,3.552713678800501e-15
+"length bias (median, angle ok)",1.107556010550196,0.0

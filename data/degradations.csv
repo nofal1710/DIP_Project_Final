@@ -1,0 +1,281 @@
+id,degradation,parameters,true_problems,seed,split,file
+U03,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,175385297,dev,data/degraded/U03__gauss15.png
+U03,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,1210629340,dev,data/degraded/U03__gauss30.png
+U03,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,494323535,dev,data/degraded/U03__sp05.png
+U03,sp15,"salt-and-pepper, density 0.15",salt_pepper,74315278,dev,data/degraded/U03__sp15.png
+U03,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,104783386,dev,data/degraded/U03__uneven.png
+U03,lowcontrast,"linear range compression to [70, 150]",low_contrast,2906214929,dev,data/degraded/U03__lowcontrast.png
+U03,lowlight,g = 255*0.7*(f/255)^2.2,low_light,2384055411,dev,data/degraded/U03__lowlight.png
+U03,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,1921864759,dev,data/degraded/U03__blur2.png
+U03,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,793305760,dev,data/degraded/U03__combo_lowlight_noise.png
+U03,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,3944573150,dev,data/degraded/U03__combo_uneven_sp.png
+U03,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,1131871756,dev,data/degraded/U03__combo_uneven_noise_blur.png
+U03,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,1289732731,dev,data/degraded/U03__motion15.png
+U03,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,2179640474,dev,data/degraded/U03__overexposure.png
+U03,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2189203137,dev,data/degraded/U03__combo_blur_noise.png
+U05,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2037273435,dev,data/degraded/U05__gauss15.png
+U05,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,993183062,dev,data/degraded/U05__gauss30.png
+U05,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3408864338,dev,data/degraded/U05__sp05.png
+U05,sp15,"salt-and-pepper, density 0.15",salt_pepper,3526628627,dev,data/degraded/U05__sp15.png
+U05,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,3226589085,dev,data/degraded/U05__uneven.png
+U05,lowcontrast,"linear range compression to [70, 150]",low_contrast,232558028,dev,data/degraded/U05__lowcontrast.png
+U05,lowlight,g = 255*0.7*(f/255)^2.2,low_light,2198322228,dev,data/degraded/U05__lowlight.png
+U05,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,291332365,dev,data/degraded/U05__blur2.png
+U05,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1572452384,dev,data/degraded/U05__combo_lowlight_noise.png
+U05,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,1277812694,dev,data/degraded/U05__combo_uneven_sp.png
+U05,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,682463914,dev,data/degraded/U05__combo_uneven_noise_blur.png
+U05,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,1103213116,dev,data/degraded/U05__motion15.png
+U05,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,2032723756,dev,data/degraded/U05__overexposure.png
+U05,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2348821060,dev,data/degraded/U05__combo_blur_noise.png
+U07,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,1469610973,test,data/degraded/U07__gauss15.png
+U07,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,365227472,test,data/degraded/U07__gauss30.png
+U07,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,2263319897,test,data/degraded/U07__sp05.png
+U07,sp15,"salt-and-pepper, density 0.15",salt_pepper,2684138520,test,data/degraded/U07__sp15.png
+U07,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2188693728,test,data/degraded/U07__uneven.png
+U07,lowcontrast,"linear range compression to [70, 150]",low_contrast,1837119623,test,data/degraded/U07__lowcontrast.png
+U07,lowlight,g = 255*0.7*(f/255)^2.2,low_light,2280811529,test,data/degraded/U07__lowlight.png
+U07,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2260889636,test,data/degraded/U07__blur2.png
+U07,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1944678816,test,data/degraded/U07__combo_lowlight_noise.png
+U07,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,2551533329,test,data/degraded/U07__combo_uneven_sp.png
+U07,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,3100357879,test,data/degraded/U07__combo_uneven_noise_blur.png
+U07,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,1161060865,test,data/degraded/U07__motion15.png
+U07,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,2554733441,test,data/degraded/U07__overexposure.png
+U07,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2312389063,test,data/degraded/U07__combo_blur_noise.png
+U10,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,3694886186,test,data/degraded/U10__gauss15.png
+U10,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,2657610535,test,data/degraded/U10__gauss30.png
+U10,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,1033223765,test,data/degraded/U10__sp05.png
+U10,sp15,"salt-and-pepper, density 0.15",salt_pepper,613322516,test,data/degraded/U10__sp15.png
+U10,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2680868282,test,data/degraded/U10__uneven.png
+U10,lowcontrast,"linear range compression to [70, 150]",low_contrast,2382159785,test,data/degraded/U10__lowcontrast.png
+U10,lowlight,g = 255*0.7*(f/255)^2.2,low_light,2761992368,test,data/degraded/U10__lowlight.png
+U10,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2412727860,test,data/degraded/U10__blur2.png
+U10,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,2370020660,test,data/degraded/U10__combo_lowlight_noise.png
+U10,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,1473611195,test,data/degraded/U10__combo_uneven_sp.png
+U10,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2441539272,test,data/degraded/U10__combo_uneven_noise_blur.png
+U10,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,1718003384,test,data/degraded/U10__motion15.png
+U10,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,1148211881,test,data/degraded/U10__overexposure.png
+U10,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,3206073339,test,data/degraded/U10__combo_blur_noise.png
+sk_camera,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,1562136412,dev,data/degraded/sk_camera__gauss15.png
+sk_camera,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,524343633,dev,data/degraded/sk_camera__gauss30.png
+sk_camera,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3574870186,dev,data/degraded/sk_camera__sp05.png
+sk_camera,sp15,"salt-and-pepper, density 0.15",salt_pepper,3423535595,dev,data/degraded/sk_camera__sp15.png
+sk_camera,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,116291182,dev,data/degraded/sk_camera__uneven.png
+sk_camera,lowcontrast,"linear range compression to [70, 150]",low_contrast,2755465412,dev,data/degraded/sk_camera__lowcontrast.png
+sk_camera,lowlight,g = 255*0.7*(f/255)^2.2,low_light,491215755,dev,data/degraded/sk_camera__lowlight.png
+sk_camera,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2720342071,dev,data/degraded/sk_camera__blur2.png
+sk_camera,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,3374339741,dev,data/degraded/sk_camera__combo_lowlight_noise.png
+sk_camera,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,2486764923,dev,data/degraded/sk_camera__combo_uneven_sp.png
+sk_camera,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2886011647,dev,data/degraded/sk_camera__combo_uneven_noise_blur.png
+sk_camera,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,3749795203,dev,data/degraded/sk_camera__motion15.png
+sk_camera,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,2002423427,dev,data/degraded/sk_camera__overexposure.png
+sk_camera,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,616555979,dev,data/degraded/sk_camera__combo_blur_noise.png
+sk_coffee,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,3608431230,test,data/degraded/sk_coffee__gauss15.png
+sk_coffee,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,2504580211,test,data/degraded/sk_coffee__gauss30.png
+sk_coffee,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,4277107057,test,data/degraded/sk_coffee__sp05.png
+sk_coffee,sp15,"salt-and-pepper, density 0.15",salt_pepper,3891546160,test,data/degraded/sk_coffee__sp15.png
+sk_coffee,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,1797437557,test,data/degraded/sk_coffee__uneven.png
+sk_coffee,lowcontrast,"linear range compression to [70, 150]",low_contrast,1836668332,test,data/degraded/sk_coffee__lowcontrast.png
+sk_coffee,lowlight,g = 255*0.7*(f/255)^2.2,low_light,3366785642,test,data/degraded/sk_coffee__lowlight.png
+sk_coffee,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,3004157986,test,data/degraded/sk_coffee__blur2.png
+sk_coffee,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,3376785342,test,data/degraded/sk_coffee__combo_lowlight_noise.png
+sk_coffee,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,1784112553,test,data/degraded/sk_coffee__combo_uneven_sp.png
+sk_coffee,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2792470381,test,data/degraded/sk_coffee__combo_uneven_noise_blur.png
+sk_coffee,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,174791778,test,data/degraded/sk_coffee__motion15.png
+sk_coffee,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,888808364,test,data/degraded/sk_coffee__overexposure.png
+sk_coffee,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,1285306451,test,data/degraded/sk_coffee__combo_blur_noise.png
+sk_chelsea,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,438920761,dev,data/degraded/sk_chelsea__gauss15.png
+sk_chelsea,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,1484124212,dev,data/degraded/sk_chelsea__gauss30.png
+sk_chelsea,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,1648987560,dev,data/degraded/sk_chelsea__sp05.png
+sk_chelsea,sp15,"salt-and-pepper, density 0.15",salt_pepper,2069019881,dev,data/degraded/sk_chelsea__sp15.png
+sk_chelsea,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2164812928,dev,data/degraded/sk_chelsea__uneven.png
+sk_chelsea,lowcontrast,"linear range compression to [70, 150]",low_contrast,3587210271,dev,data/degraded/sk_chelsea__lowcontrast.png
+sk_chelsea,lowlight,g = 255*0.7*(f/255)^2.2,low_light,551091061,dev,data/degraded/sk_chelsea__lowlight.png
+sk_chelsea,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,1285299366,dev,data/degraded/sk_chelsea__blur2.png
+sk_chelsea,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,2050958654,dev,data/degraded/sk_chelsea__combo_lowlight_noise.png
+sk_chelsea,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,3899901356,dev,data/degraded/sk_chelsea__combo_uneven_sp.png
+sk_chelsea,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,4263628469,dev,data/degraded/sk_chelsea__combo_uneven_noise_blur.png
+sk_chelsea,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,3793679741,dev,data/degraded/sk_chelsea__motion15.png
+sk_chelsea,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,1714055347,dev,data/degraded/sk_chelsea__overexposure.png
+sk_chelsea,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,1014294652,dev,data/degraded/sk_chelsea__combo_blur_noise.png
+sk_rocket,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,3290823489,dev,data/degraded/sk_rocket__gauss15.png
+sk_rocket,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,2256104780,dev,data/degraded/sk_rocket__gauss30.png
+sk_rocket,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,2291131354,dev,data/degraded/sk_rocket__sp05.png
+sk_rocket,sp15,"salt-and-pepper, density 0.15",salt_pepper,2442449563,dev,data/degraded/sk_rocket__sp15.png
+sk_rocket,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,906744173,dev,data/degraded/sk_rocket__uneven.png
+sk_rocket,lowcontrast,"linear range compression to [70, 150]",low_contrast,1129213712,dev,data/degraded/sk_rocket__lowcontrast.png
+sk_rocket,lowlight,g = 255*0.7*(f/255)^2.2,low_light,2128088806,dev,data/degraded/sk_rocket__lowlight.png
+sk_rocket,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,4068330200,dev,data/degraded/sk_rocket__blur2.png
+sk_rocket,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,595207192,dev,data/degraded/sk_rocket__combo_lowlight_noise.png
+sk_rocket,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,1490966838,dev,data/degraded/sk_rocket__combo_uneven_sp.png
+sk_rocket,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,3712774368,dev,data/degraded/sk_rocket__combo_uneven_noise_blur.png
+sk_rocket,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,3156082926,dev,data/degraded/sk_rocket__motion15.png
+sk_rocket,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,4127451953,dev,data/degraded/sk_rocket__overexposure.png
+sk_rocket,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,740179898,dev,data/degraded/sk_rocket__combo_blur_noise.png
+sk_coins,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,611541563,dev,data/degraded/sk_coins__gauss15.png
+sk_coins,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,1714418742,dev,data/degraded/sk_coins__gauss30.png
+sk_coins,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3577905336,dev,data/degraded/sk_coins__sp05.png
+sk_coins,sp15,"salt-and-pepper, density 0.15",salt_pepper,3428430329,dev,data/degraded/sk_coins__sp15.png
+sk_coins,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,3044783463,dev,data/degraded/sk_coins__uneven.png
+sk_coins,lowcontrast,"linear range compression to [70, 150]",low_contrast,4192580669,dev,data/degraded/sk_coins__lowcontrast.png
+sk_coins,lowlight,g = 255*0.7*(f/255)^2.2,low_light,3471360093,dev,data/degraded/sk_coins__lowlight.png
+sk_coins,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,1369180111,dev,data/degraded/sk_coins__blur2.png
+sk_coins,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,4115569697,dev,data/degraded/sk_coins__combo_lowlight_noise.png
+sk_coins,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,3978152884,dev,data/degraded/sk_coins__combo_uneven_sp.png
+sk_coins,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,4217273900,dev,data/degraded/sk_coins__combo_uneven_noise_blur.png
+sk_coins,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,204394069,dev,data/degraded/sk_coins__motion15.png
+sk_coins,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,3009813663,dev,data/degraded/sk_coins__overexposure.png
+sk_coins,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,790437412,dev,data/degraded/sk_coins__combo_blur_noise.png
+sk_brick,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2310290549,dev,data/degraded/sk_brick__gauss15.png
+sk_brick,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,3421022840,dev,data/degraded/sk_brick__gauss30.png
+sk_brick,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3915231126,dev,data/degraded/sk_brick__sp05.png
+sk_brick,sp15,"salt-and-pepper, density 0.15",salt_pepper,4031160023,dev,data/degraded/sk_brick__sp15.png
+sk_brick,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,363707661,dev,data/degraded/sk_brick__uneven.png
+sk_brick,lowcontrast,"linear range compression to [70, 150]",low_contrast,3369076309,dev,data/degraded/sk_brick__lowcontrast.png
+sk_brick,lowlight,g = 255*0.7*(f/255)^2.2,low_light,1596025748,dev,data/degraded/sk_brick__lowlight.png
+sk_brick,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2373326127,dev,data/degraded/sk_brick__blur2.png
+sk_brick,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,3009097914,dev,data/degraded/sk_brick__combo_lowlight_noise.png
+sk_brick,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,649788586,dev,data/degraded/sk_brick__combo_uneven_sp.png
+sk_brick,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,1702313589,dev,data/degraded/sk_brick__combo_uneven_noise_blur.png
+sk_brick,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,2649187740,dev,data/degraded/sk_brick__motion15.png
+sk_brick,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,4030644295,dev,data/degraded/sk_brick__overexposure.png
+sk_brick,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,3587802224,dev,data/degraded/sk_brick__combo_blur_noise.png
+cv_building,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2216648308,test,data/degraded/cv_building__gauss15.png
+cv_building,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,3326331001,test,data/degraded/cv_building__gauss30.png
+cv_building,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3561193488,test,data/degraded/cv_building__sp05.png
+cv_building,sp15,"salt-and-pepper, density 0.15",salt_pepper,3445141841,test,data/degraded/cv_building__sp15.png
+cv_building,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,3550839431,test,data/degraded/cv_building__uneven.png
+cv_building,lowcontrast,"linear range compression to [70, 150]",low_contrast,142436321,test,data/degraded/cv_building__lowcontrast.png
+cv_building,lowlight,g = 255*0.7*(f/255)^2.2,low_light,673968224,test,data/degraded/cv_building__lowlight.png
+cv_building,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2307927317,test,data/degraded/cv_building__blur2.png
+cv_building,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,2366024980,test,data/degraded/cv_building__combo_lowlight_noise.png
+cv_building,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,2104656996,test,data/degraded/cv_building__combo_uneven_sp.png
+cv_building,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,1738839871,test,data/degraded/cv_building__combo_uneven_noise_blur.png
+cv_building,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,3941465704,test,data/degraded/cv_building__motion15.png
+cv_building,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,1022499507,test,data/degraded/cv_building__overexposure.png
+cv_building,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2841551807,test,data/degraded/cv_building__combo_blur_noise.png
+cv_home,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,1879937437,dev,data/degraded/cv_home__gauss15.png
+cv_home,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,844171152,dev,data/degraded/cv_home__gauss30.png
+cv_home,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,1772497488,dev,data/degraded/cv_home__sp05.png
+cv_home,sp15,"salt-and-pepper, density 0.15",salt_pepper,1891441425,dev,data/degraded/cv_home__sp15.png
+cv_home,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,366951057,dev,data/degraded/cv_home__uneven.png
+cv_home,lowcontrast,"linear range compression to [70, 150]",low_contrast,4225629944,dev,data/degraded/cv_home__lowcontrast.png
+cv_home,lowlight,g = 255*0.7*(f/255)^2.2,low_light,4043946099,dev,data/degraded/cv_home__lowlight.png
+cv_home,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,4294019375,dev,data/degraded/cv_home__blur2.png
+cv_home,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1762086461,dev,data/degraded/cv_home__combo_lowlight_noise.png
+cv_home,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,672268353,dev,data/degraded/cv_home__combo_uneven_sp.png
+cv_home,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,1382840845,dev,data/degraded/cv_home__combo_uneven_noise_blur.png
+cv_home,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,869250683,dev,data/degraded/cv_home__motion15.png
+cv_home,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,1483346666,dev,data/degraded/cv_home__overexposure.png
+cv_home,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,3792639868,dev,data/degraded/cv_home__combo_blur_noise.png
+cv_fruits,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2808618474,dev,data/degraded/cv_fruits__gauss15.png
+cv_fruits,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,3845426151,dev,data/degraded/cv_fruits__gauss30.png
+cv_fruits,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,2419736391,dev,data/degraded/cv_fruits__sp05.png
+cv_fruits,sp15,"salt-and-pepper, density 0.15",salt_pepper,2300644870,dev,data/degraded/cv_fruits__sp15.png
+cv_fruits,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2105647984,dev,data/degraded/cv_fruits__uneven.png
+cv_fruits,lowcontrast,"linear range compression to [70, 150]",low_contrast,3844562092,dev,data/degraded/cv_fruits__lowcontrast.png
+cv_fruits,lowlight,g = 255*0.7*(f/255)^2.2,low_light,1069496672,dev,data/degraded/cv_fruits__lowlight.png
+cv_fruits,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2094764285,dev,data/degraded/cv_fruits__blur2.png
+cv_fruits,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1459861706,dev,data/degraded/cv_fruits__combo_lowlight_noise.png
+cv_fruits,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,2732402158,dev,data/degraded/cv_fruits__combo_uneven_sp.png
+cv_fruits,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2808913220,dev,data/degraded/cv_fruits__combo_uneven_noise_blur.png
+cv_fruits,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,4252579688,dev,data/degraded/cv_fruits__motion15.png
+cv_fruits,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,879918501,dev,data/degraded/cv_fruits__overexposure.png
+cv_fruits,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2766956064,dev,data/degraded/cv_fruits__combo_blur_noise.png
+cv_baboon,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2784840172,dev,data/degraded/cv_baboon__gauss15.png
+cv_baboon,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,3886145505,dev,data/degraded/cv_baboon__gauss30.png
+cv_baboon,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,941984096,dev,data/degraded/cv_baboon__sp05.png
+cv_baboon,sp15,"salt-and-pepper, density 0.15",salt_pepper,557758497,dev,data/degraded/cv_baboon__sp15.png
+cv_baboon,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2236002227,dev,data/degraded/cv_baboon__uneven.png
+cv_baboon,lowcontrast,"linear range compression to [70, 150]",low_contrast,1237424751,dev,data/degraded/cv_baboon__lowcontrast.png
+cv_baboon,lowlight,g = 255*0.7*(f/255)^2.2,low_light,3604875521,dev,data/degraded/cv_baboon__lowlight.png
+cv_baboon,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,3648600608,dev,data/degraded/cv_baboon__blur2.png
+cv_baboon,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1680771919,dev,data/degraded/cv_baboon__combo_lowlight_noise.png
+cv_baboon,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,2218997085,dev,data/degraded/cv_baboon__combo_uneven_sp.png
+cv_baboon,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,4045831513,dev,data/degraded/cv_baboon__combo_uneven_noise_blur.png
+cv_baboon,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,337118985,dev,data/degraded/cv_baboon__motion15.png
+cv_baboon,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,917702761,dev,data/degraded/cv_baboon__overexposure.png
+cv_baboon,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,4137818630,dev,data/degraded/cv_baboon__combo_blur_noise.png
+cv_board,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,3898525688,dev,data/degraded/cv_board__gauss15.png
+cv_board,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,2852278773,dev,data/degraded/cv_board__gauss30.png
+cv_board,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,1903722082,dev,data/degraded/cv_board__sp05.png
+cv_board,sp15,"salt-and-pepper, density 0.15",salt_pepper,1751338787,dev,data/degraded/cv_board__sp15.png
+cv_board,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2494161875,dev,data/degraded/cv_board__uneven.png
+cv_board,lowcontrast,"linear range compression to [70, 150]",low_contrast,4032216618,dev,data/degraded/cv_board__lowcontrast.png
+cv_board,lowlight,g = 255*0.7*(f/255)^2.2,low_light,3427368690,dev,data/degraded/cv_board__lowlight.png
+cv_board,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,926811899,dev,data/degraded/cv_board__blur2.png
+cv_board,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,2596121508,dev,data/degraded/cv_board__combo_lowlight_noise.png
+cv_board,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,2607834267,dev,data/degraded/cv_board__combo_uneven_sp.png
+cv_board,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2819859642,dev,data/degraded/cv_board__combo_uneven_noise_blur.png
+cv_board,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,244281594,dev,data/degraded/cv_board__motion15.png
+cv_board,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,817637970,dev,data/degraded/cv_board__overexposure.png
+cv_board,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2226802386,dev,data/degraded/cv_board__combo_blur_noise.png
+cv_aero1,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,1646456828,dev,data/degraded/cv_aero1__gauss15.png
+cv_aero1,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,545159665,dev,data/degraded/cv_aero1__gauss30.png
+cv_aero1,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,2803834237,dev,data/degraded/cv_aero1__sp05.png
+cv_aero1,sp15,"salt-and-pepper, density 0.15",salt_pepper,3187944508,dev,data/degraded/cv_aero1__sp15.png
+cv_aero1,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2370309064,dev,data/degraded/cv_aero1__uneven.png
+cv_aero1,lowcontrast,"linear range compression to [70, 150]",low_contrast,3347931873,dev,data/degraded/cv_aero1__lowcontrast.png
+cv_aero1,lowlight,g = 255*0.7*(f/255)^2.2,low_light,3417228995,dev,data/degraded/cv_aero1__lowlight.png
+cv_aero1,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,3135269997,dev,data/degraded/cv_aero1__blur2.png
+cv_aero1,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1093023176,dev,data/degraded/cv_aero1__combo_lowlight_noise.png
+cv_aero1,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,1692301331,dev,data/degraded/cv_aero1__combo_uneven_sp.png
+cv_aero1,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,1640070013,dev,data/degraded/cv_aero1__combo_uneven_noise_blur.png
+cv_aero1,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,157862091,dev,data/degraded/cv_aero1__motion15.png
+cv_aero1,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,1010690742,dev,data/degraded/cv_aero1__overexposure.png
+cv_aero1,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,1730603996,dev,data/degraded/cv_aero1__combo_blur_noise.png
+cv_graf1,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,1900461394,test,data/degraded/cv_graf1__gauss15.png
+cv_graf1,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,857353055,test,data/degraded/cv_graf1__gauss30.png
+cv_graf1,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,84685209,test,data/degraded/cv_graf1__sp05.png
+cv_graf1,sp15,"salt-and-pepper, density 0.15",salt_pepper,471269592,test,data/degraded/cv_graf1__sp15.png
+cv_graf1,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2239951824,test,data/degraded/cv_graf1__uneven.png
+cv_graf1,lowcontrast,"linear range compression to [70, 150]",low_contrast,2150504820,test,data/degraded/cv_graf1__lowcontrast.png
+cv_graf1,lowlight,g = 255*0.7*(f/255)^2.2,low_light,4208143486,test,data/degraded/cv_graf1__lowlight.png
+cv_graf1,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,488986912,test,data/degraded/cv_graf1__blur2.png
+cv_graf1,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1409305688,test,data/degraded/cv_graf1__combo_lowlight_noise.png
+cv_graf1,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,3681998125,test,data/degraded/cv_graf1__combo_uneven_sp.png
+cv_graf1,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2955052250,test,data/degraded/cv_graf1__combo_uneven_noise_blur.png
+cv_graf1,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,940909174,test,data/degraded/cv_graf1__motion15.png
+cv_graf1,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,3156160006,test,data/degraded/cv_graf1__overexposure.png
+cv_graf1,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,2801295066,test,data/degraded/cv_graf1__combo_blur_noise.png
+cv_butterfly,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2524709217,dev,data/degraded/cv_butterfly__gauss15.png
+cv_butterfly,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,3558905708,dev,data/degraded/cv_butterfly__gauss30.png
+cv_butterfly,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3432177050,dev,data/degraded/cv_butterfly__sp05.png
+cv_butterfly,sp15,"salt-and-pepper, density 0.15",salt_pepper,3582586075,dev,data/degraded/cv_butterfly__sp15.png
+cv_butterfly,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,118736862,dev,data/degraded/cv_butterfly__uneven.png
+cv_butterfly,lowcontrast,"linear range compression to [70, 150]",low_contrast,3040076013,dev,data/degraded/cv_butterfly__lowcontrast.png
+cv_butterfly,lowlight,g = 255*0.7*(f/255)^2.2,low_light,1172600788,dev,data/degraded/cv_butterfly__lowlight.png
+cv_butterfly,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2229638774,dev,data/degraded/cv_butterfly__blur2.png
+cv_butterfly,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,2158812236,dev,data/degraded/cv_butterfly__combo_lowlight_noise.png
+cv_butterfly,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,150248291,dev,data/degraded/cv_butterfly__combo_uneven_sp.png
+cv_butterfly,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,86829691,dev,data/degraded/cv_butterfly__combo_uneven_noise_blur.png
+cv_butterfly,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,2267183580,dev,data/degraded/cv_butterfly__motion15.png
+cv_butterfly,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,905517087,dev,data/degraded/cv_butterfly__overexposure.png
+cv_butterfly,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,927969283,dev,data/degraded/cv_butterfly__combo_blur_noise.png
+cv_rubberwhale1,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,2841353302,dev,data/degraded/cv_rubberwhale1__gauss15.png
+cv_rubberwhale1,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,3943107163,dev,data/degraded/cv_rubberwhale1__gauss30.png
+cv_rubberwhale1,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,3253230716,dev,data/degraded/cv_rubberwhale1__sp05.png
+cv_rubberwhale1,sp15,"salt-and-pepper, density 0.15",salt_pepper,3639831869,dev,data/degraded/cv_rubberwhale1__sp15.png
+cv_rubberwhale1,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,2508729720,dev,data/degraded/cv_rubberwhale1__uneven.png
+cv_rubberwhale1,lowcontrast,"linear range compression to [70, 150]",low_contrast,1101501454,dev,data/degraded/cv_rubberwhale1__lowcontrast.png
+cv_rubberwhale1,lowlight,g = 255*0.7*(f/255)^2.2,low_light,4251383110,dev,data/degraded/cv_rubberwhale1__lowlight.png
+cv_rubberwhale1,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,3447827386,dev,data/degraded/cv_rubberwhale1__blur2.png
+cv_rubberwhale1,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,1049229096,dev,data/degraded/cv_rubberwhale1__combo_lowlight_noise.png
+cv_rubberwhale1,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,809225250,dev,data/degraded/cv_rubberwhale1__combo_uneven_sp.png
+cv_rubberwhale1,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2005311511,dev,data/degraded/cv_rubberwhale1__combo_uneven_noise_blur.png
+cv_rubberwhale1,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,1067514702,dev,data/degraded/cv_rubberwhale1__motion15.png
+cv_rubberwhale1,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,202260393,dev,data/degraded/cv_rubberwhale1__overexposure.png
+cv_rubberwhale1,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,917245522,dev,data/degraded/cv_rubberwhale1__combo_blur_noise.png
+cv_smarties,gauss15,"additive Gaussian noise, mean 0, sigma 15",gaussian_noise,1071059865,test,data/degraded/cv_smarties__gauss15.png
+cv_smarties,gauss30,"additive Gaussian noise, mean 0, sigma 30",gaussian_noise,2106295700,test,data/degraded/cv_smarties__gauss30.png
+cv_smarties,sp05,"salt-and-pepper, density 0.05 (half 0, half 255)",salt_pepper,48390741,test,data/degraded/cv_smarties__sp05.png
+cv_smarties,sp15,"salt-and-pepper, density 0.15",salt_pepper,469324564,test,data/degraded/cv_smarties__sp15.png
+cv_smarties,uneven,"multiplicative field 0.6*ramp(35 deg)+0.4*radial(random centre), range [0.2, 1]",uneven_illumination,279931954,test,data/degraded/cv_smarties__uneven.png
+cv_smarties,lowcontrast,"linear range compression to [70, 150]",low_contrast,196794325,test,data/degraded/cv_smarties__lowcontrast.png
+cv_smarties,lowlight,g = 255*0.7*(f/255)^2.2,low_light,4130055912,test,data/degraded/cv_smarties__lowlight.png
+cv_smarties,blur2,"Gaussian PSF, sigma 2.0 (kernel 13x13), reflect boundary",gaussian_blur,2414885352,test,data/degraded/cv_smarties__blur2.png
+cv_smarties,combo_lowlight_noise,"lowlight, then Gaussian noise sigma 8",gaussian_noise+low_light,2802006470,test,data/degraded/cv_smarties__combo_lowlight_noise.png
+cv_smarties,combo_uneven_sp,"uneven field range [0.25, 1], then salt-and-pepper 0.05",salt_pepper+uneven_illumination,3671524785,test,data/degraded/cv_smarties__combo_uneven_sp.png
+cv_smarties,combo_uneven_noise_blur,"uneven [0.25, 1], Gaussian blur sigma 1.2, Gaussian noise sigma 10",gaussian_blur+gaussian_noise+uneven_illumination,2364460506,test,data/degraded/cv_smarties__combo_uneven_noise_blur.png
+cv_smarties,motion15,"linear motion PSF, length 15 px, angle 30 deg, reflect boundary",motion_blur,887990496,test,data/degraded/cv_smarties__motion15.png
+cv_smarties,overexposure,"g = min(255, 255*1.2*(f/255)^0.5) (highlights clipped)",overexposure,491071926,test,data/degraded/cv_smarties__overexposure.png
+cv_smarties,combo_blur_noise,"Gaussian blur sigma 2.0, then Gaussian noise sigma 5",gaussian_blur+gaussian_noise,1598038117,test,data/degraded/cv_smarties__combo_blur_noise.png

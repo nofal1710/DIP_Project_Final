@@ -1,0 +1,16 @@
+DETECTION
+  [ ] low_light            mean = 94.389 >= 60.941 -> not detected
+  [ ] overexposure         mean = 94.389 < 160.870 -> not detected
+  [ ] low_contrast         dynamic_range = 222.000 >= 71.500 -> not detected
+  [x] uneven_illumination  illum_unevenness = 0.959 >= 0.419 -> DETECTED
+  [ ] gaussian_noise       noise_sigma = 0.626 < 4.886 -> not detected
+  [ ] salt_pepper          impulse_fraction = 0.000 < 0.023 -> not detected
+  [x] gaussian_blur        blur_sigma = 0.954 >= 0.949 -> DETECTED
+  [ ] motion_blur          motion_cepstrum_peak = 2.798 < 11.039 -> not detected
+DECISIONS
+  impulse      skipped: (not run)  | no related problem detected
+  deblur       APPLIED: Wiener deconvolution, Gaussian PSF sigma 0.95, K=0.0030  | blur detected (sigma est 0.95, anisotropy 0.62); K from noise 0.6 / signal variance
+  denoise      skipped: (not run)  | no related problem detected
+  illumination APPLIED: CLAHE clip 1.0  | uneven illumination (trend 4.00)
+  contrast     skipped: (not run)  | no related problem detected
+total time 187 ms

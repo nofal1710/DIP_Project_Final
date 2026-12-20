@@ -1,0 +1,6 @@
+image,condition,mean,std,min,max,p1,p99,entropy,dark_frac,bright_frac
+U04,dark / under-exposed,65.215,30.399,0,254,6.0,115.0,6.58,0.201,0.0
+U06,low contrast (overcast),106.518,43.653,0,255,14.0,192.0,7.164,0.037,0.003
+U08,uneven illumination,114.903,70.032,0,255,4.0,233.0,7.724,0.196,0.024
+sk_page,uneven (document),171.545,56.815,0,255,27.0,241.0,7.444,0.012,0.218
+U07,well exposed (reference),122.752,60.111,0,255,4.0,238.0,7.752,0.083,0.024

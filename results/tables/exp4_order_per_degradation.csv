@@ -1,0 +1,52 @@
+order,illumination,contrast,degradation,PSNR,SSIM,s,n
+input (no processing),-,-,combo_lowlight_noise,10.418740042488547,0.36222279173677424,0.0,14
+O1 denoise>illum>contrast,auto_gamma,clahe1.5,combo_lowlight_noise,21.416403469049442,0.6740734112246018,0.06214378571429994,14
+O1 denoise>illum>contrast,auto_gamma,stretch,combo_lowlight_noise,18.489930812275926,0.6206189960706691,0.06416588892865807,14
+O1 denoise>illum>contrast,homomorphic,clahe1.5,combo_lowlight_noise,16.425926790987827,0.5261754618601622,0.14036385899999004,14
+O1 denoise>illum>contrast,homomorphic,stretch,combo_lowlight_noise,15.40562254291078,0.5598480762414617,0.1433442865714564,14
+O2 illum>contrast>denoise,auto_gamma,clahe1.5,combo_lowlight_noise,21.66378936515233,0.684289842904161,0.10514904885712895,14
+O2 illum>contrast>denoise,auto_gamma,stretch,combo_lowlight_noise,16.12612062453521,0.5906369725042184,0.08638781564286546,14
+O2 illum>contrast>denoise,homomorphic,clahe1.5,combo_lowlight_noise,17.974800085593046,0.6476964607412375,0.188500152571448,14
+O2 illum>contrast>denoise,homomorphic,stretch,combo_lowlight_noise,15.791558743442224,0.6341302899409172,0.17978765621426515,14
+O3 illum>denoise>contrast,auto_gamma,clahe1.5,combo_lowlight_noise,21.149831287650688,0.6245688980617875,0.07974492371444544,14
+O3 illum>denoise>contrast,auto_gamma,stretch,combo_lowlight_noise,15.597226939132302,0.583435682638911,0.08146715121441568,14
+O3 illum>denoise>contrast,homomorphic,clahe1.5,combo_lowlight_noise,16.406196764502333,0.6136395814395336,0.17419452021411935,14
+O3 illum>denoise>contrast,homomorphic,stretch,combo_lowlight_noise,15.095828954734989,0.555908890523746,0.17321700114260757,14
+O4 denoise>illum>contrast>sharpen,auto_gamma,clahe1.5,combo_lowlight_noise,21.232637380022016,0.6391248800571739,0.08286181392850267,14
+O4 denoise>illum>contrast>sharpen,auto_gamma,stretch,combo_lowlight_noise,18.28964545752485,0.5884382054809641,0.08233173292858607,14
+O4 denoise>illum>contrast>sharpen,homomorphic,clahe1.5,combo_lowlight_noise,16.105893639020714,0.4814464101440289,0.15581337014305063,14
+O4 denoise>illum>contrast>sharpen,homomorphic,stretch,combo_lowlight_noise,15.293690657180113,0.5278515247423798,0.15269071771441695,14
+input (no processing),-,-,combo_uneven_sp,14.817529421525437,0.3493113566016869,0.0,14
+O1 denoise>illum>contrast,auto_gamma,clahe1.5,combo_uneven_sp,18.57724764418314,0.8173299369022139,0.062345197928509934,14
+O1 denoise>illum>contrast,auto_gamma,stretch,combo_uneven_sp,15.836331581573663,0.7948836666291695,0.06279728521423879,14
+O1 denoise>illum>contrast,homomorphic,clahe1.5,combo_uneven_sp,17.36487914150202,0.7758568001196859,0.1331517326427729,14
+O1 denoise>illum>contrast,homomorphic,stretch,combo_uneven_sp,17.374037081092226,0.8060013118858274,0.1368557918571501,14
+O2 illum>contrast>denoise,auto_gamma,clahe1.5,combo_uneven_sp,18.814674030829803,0.8193251138704157,0.06584690921425006,14
+O2 illum>contrast>denoise,auto_gamma,stretch,combo_uneven_sp,18.168632578345967,0.7825974601858273,0.0645591327143263,14
+O2 illum>contrast>denoise,homomorphic,clahe1.5,combo_uneven_sp,17.928831421106175,0.8014232771646853,0.14419397607142465,14
+O2 illum>contrast>denoise,homomorphic,stretch,combo_uneven_sp,16.55045804983765,0.7833215092746704,0.14291687749999124,14
+O3 illum>denoise>contrast,auto_gamma,clahe1.5,combo_uneven_sp,18.741465244527976,0.8198274933643867,0.062254636928498384,14
+O3 illum>denoise>contrast,auto_gamma,stretch,combo_uneven_sp,15.86806789795723,0.7951802553013974,0.06302721778563734,14
+O3 illum>denoise>contrast,homomorphic,clahe1.5,combo_uneven_sp,18.019095013858145,0.8247464740428088,0.13745335549999385,14
+O3 illum>denoise>contrast,homomorphic,stretch,combo_uneven_sp,17.308109106274067,0.805453462043536,0.14225833142849556,14
+O4 denoise>illum>contrast>sharpen,auto_gamma,clahe1.5,combo_uneven_sp,18.435099387662177,0.8067966427990604,0.08305765364281927,14
+O4 denoise>illum>contrast>sharpen,auto_gamma,stretch,combo_uneven_sp,15.785064228685318,0.7907604586803474,0.08223837728561582,14
+O4 denoise>illum>contrast>sharpen,homomorphic,clahe1.5,combo_uneven_sp,17.047494415988083,0.7414817262145968,0.15572404571428575,14
+O4 denoise>illum>contrast>sharpen,homomorphic,stretch,combo_uneven_sp,17.236212274167674,0.7949380910124316,0.15478555800008767,14
+input (no processing),-,-,combo_uneven_noise_blur,17.086275495161523,0.4475162900996736,0.0,14
+O1 denoise>illum>contrast,auto_gamma,clahe1.5,combo_uneven_noise_blur,18.26681457173183,0.6313242497395745,0.06205907542857858,14
+O1 denoise>illum>contrast,auto_gamma,stretch,combo_uneven_noise_blur,15.53382555539631,0.6279845849403234,0.0650240284285571,14
+O1 denoise>illum>contrast,homomorphic,clahe1.5,combo_uneven_noise_blur,17.157012715129266,0.5524450686966552,0.1446437290000761,14
+O1 denoise>illum>contrast,homomorphic,stretch,combo_uneven_noise_blur,17.241732769240787,0.6358732987251582,0.14012939357144205,14
+O2 illum>contrast>denoise,auto_gamma,clahe1.5,combo_uneven_noise_blur,18.176248731136717,0.6471993179311625,0.09947871535717111,14
+O2 illum>contrast>denoise,auto_gamma,stretch,combo_uneven_noise_blur,15.383573765110572,0.6197178433577477,0.08308072085726183,14
+O2 illum>contrast>denoise,homomorphic,clahe1.5,combo_uneven_noise_blur,17.57844159847181,0.632953000972074,0.17698125271437806,14
+O2 illum>contrast>denoise,homomorphic,stretch,combo_uneven_noise_blur,17.638442821386064,0.6627280840690742,0.171948490785683,14
+O3 illum>denoise>contrast,auto_gamma,clahe1.5,combo_uneven_noise_blur,18.01747535719583,0.617768247428318,0.0674942632857827,14
+O3 illum>denoise>contrast,auto_gamma,stretch,combo_uneven_noise_blur,15.45856956608507,0.6223001592892728,0.06856837721427057,14
+O3 illum>denoise>contrast,homomorphic,clahe1.5,combo_uneven_noise_blur,17.35584032124292,0.6278461267919467,0.1696563266427477,14
+O3 illum>denoise>contrast,homomorphic,stretch,combo_uneven_noise_blur,16.914396001938666,0.6491922745905926,0.17141891221422156,14
+O4 denoise>illum>contrast>sharpen,auto_gamma,clahe1.5,combo_uneven_noise_blur,18.243697432006446,0.6084504163067148,0.08444344235707442,14
+O4 denoise>illum>contrast>sharpen,auto_gamma,stretch,combo_uneven_noise_blur,15.544651709585565,0.6122159916748361,0.08376709692847076,14
+O4 denoise>illum>contrast>sharpen,homomorphic,clahe1.5,combo_uneven_noise_blur,17.011295736312693,0.5181228263257395,0.16044320807148843,14
+O4 denoise>illum>contrast>sharpen,homomorphic,stretch,combo_uneven_noise_blur,17.223399107408934,0.6153523447358384,0.16498624828578354,14

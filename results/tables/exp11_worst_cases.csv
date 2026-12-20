@@ -1,0 +1,6 @@
+image,degradation,SSIM_in,SSIM_v1,SSIM_v2,PSNR_in,PSNR_v2,missed,false,v2_stages
+cv_smarties,uneven,0.9011416096102548,0.8102760024564307,0.6013599837096902,10.16771364706923,5.446639813082981,uneven_illumination,overexposure,illumination: gamma 2.50 (darken)
+cv_smarties,combo_blur_noise,0.8159629503240012,0.7245572320530678,0.5266237673982614,27.428312028738837,16.34215814183993,,overexposure,"deblur: Wiener deconvolution, Gaussian PSF sigma 1.82, K=0.0217 | illumination: gamma 2.50 (darken)"
+cv_smarties,motion15,0.8974512169336978,0.7685130989635107,0.6387511736622302,24.689503614671125,16.788009984743674,,overexposure,"deblur: Wiener deconvolution, motion PSF length 15.0px angle 30 deg, K=0.0030 | illumination: gamma 2.50 (darken)"
+cv_building,uneven,0.8804336119828209,0.9329383008362025,0.703478929165841,13.57739187593876,15.325888307134614,,gaussian_blur,"deblur: Wiener deconvolution, Gaussian PSF sigma 0.97, K=0.0030 | illumination: CLAHE clip 1.0"
+cv_smarties,blur2,0.9459751293113754,0.7890918816662597,0.8151940972048697,28.081602713614103,17.705335868758908,,overexposure,"deblur: Wiener deconvolution, Gaussian PSF sigma 2.25, K=0.0030 | illumination: gamma 2.50 (darken)"

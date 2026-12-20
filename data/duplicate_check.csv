@@ -1,0 +1,16 @@
+hamming_distance_of_64bit_dhash,image_a,image_b
+14,sk_page,cv_sudoku
+20,U02,cv_smarties
+20,U03,cv_baboon
+21,cv_building,cv_graf1
+22,sk_brick,cv_baboon
+23,U03,U10
+23,U09,sk_coffee
+23,cv_board,cv_butterfly
+23,cv_sudoku,sk_camera
+24,U03,sk_brick
+24,U04,U06
+24,U05,sk_rocket
+24,cv_sudoku,cv_graf1
+24,sk_camera,cv_rubberwhale1
+24,sk_moon,cv_smarties

@@ -1,0 +1,16 @@
+DETECTION
+  [ ] low_light            mean = 65.215 >= 60.941 -> not detected
+  [ ] overexposure         mean = 65.215 < 160.870 -> not detected
+  [ ] low_contrast         dynamic_range = 109.000 >= 71.500 -> not detected
+  [x] uneven_illumination  illum_unevenness = 0.677 >= 0.419 -> DETECTED
+  [ ] gaussian_noise       noise_sigma = 0.154 < 4.886 -> not detected
+  [ ] salt_pepper          impulse_fraction = 0.000 < 0.023 -> not detected
+  [ ] gaussian_blur        blur_sigma = 0.548 < 0.949 -> not detected
+  [ ] motion_blur          motion_cepstrum_peak = 3.939 < 11.039 -> not detected
+DECISIONS
+  impulse      skipped: (not run)  | no related problem detected
+  deblur       skipped: (not run)  | no related problem detected
+  denoise      skipped: (not run)  | no related problem detected
+  illumination APPLIED: CLAHE clip 1.0  | uneven illumination (trend 1.75)
+  contrast     skipped: (not run)  | no related problem detected
+total time 161 ms
